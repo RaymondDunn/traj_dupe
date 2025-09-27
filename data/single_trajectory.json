@@ -1,0 +1,317 @@
+[
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.071659,
+    "relative_time": 0.0,
+    "x_position": 1018,
+    "y_position": 431
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.0942996,
+    "relative_time": 0.022640466690063477,
+    "x_position": 1018,
+    "y_position": 431
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.114971,
+    "relative_time": 0.04331183433532715,
+    "x_position": 1018,
+    "y_position": 431
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.1352792,
+    "relative_time": 0.06362009048461914,
+    "x_position": 1018,
+    "y_position": 431
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.1561134,
+    "relative_time": 0.08445429801940918,
+    "x_position": 1018,
+    "y_position": 431
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.1764731,
+    "relative_time": 0.10481405258178711,
+    "x_position": 1018,
+    "y_position": 431
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.197068,
+    "relative_time": 0.12540888786315918,
+    "x_position": 1018,
+    "y_position": 431
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.2176945,
+    "relative_time": 0.14603543281555176,
+    "x_position": 1018,
+    "y_position": 431
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.2384205,
+    "relative_time": 0.1667613983154297,
+    "x_position": 1018,
+    "y_position": 431
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.2589989,
+    "relative_time": 0.18733978271484375,
+    "x_position": 1018,
+    "y_position": 431
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.2799158,
+    "relative_time": 0.20825672149658203,
+    "x_position": 1018,
+    "y_position": 431
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.3003614,
+    "relative_time": 0.22870230674743652,
+    "x_position": 1018,
+    "y_position": 431
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.3208518,
+    "relative_time": 0.2491927146911621,
+    "x_position": 1018,
+    "y_position": 431
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.3416383,
+    "relative_time": 0.26997923851013184,
+    "x_position": 1018,
+    "y_position": 431
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.3620768,
+    "relative_time": 0.2904176712036133,
+    "x_position": 1018,
+    "y_position": 431
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.3826451,
+    "relative_time": 0.3109860420227051,
+    "x_position": 1018,
+    "y_position": 431
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.403459,
+    "relative_time": 0.3317999839782715,
+    "x_position": 1018,
+    "y_position": 431
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.4239774,
+    "relative_time": 0.35231828689575195,
+    "x_position": 970,
+    "y_position": 414
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.4446464,
+    "relative_time": 0.3729872703552246,
+    "x_position": 892,
+    "y_position": 401
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.465217,
+    "relative_time": 0.3935580253601074,
+    "x_position": 834,
+    "y_position": 401
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.4856985,
+    "relative_time": 0.41403937339782715,
+    "x_position": 791,
+    "y_position": 404
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.505875,
+    "relative_time": 0.4342160224914551,
+    "x_position": 756,
+    "y_position": 404
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.5266857,
+    "relative_time": 0.45502662658691406,
+    "x_position": 736,
+    "y_position": 405
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.5471992,
+    "relative_time": 0.4755401611328125,
+    "x_position": 703,
+    "y_position": 405
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.5678527,
+    "relative_time": 0.49619364738464355,
+    "x_position": 678,
+    "y_position": 407
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.5883276,
+    "relative_time": 0.5166685581207275,
+    "x_position": 661,
+    "y_position": 410
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.608637,
+    "relative_time": 0.536978006362915,
+    "x_position": 642,
+    "y_position": 411
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.6293843,
+    "relative_time": 0.557725191116333,
+    "x_position": 629,
+    "y_position": 414
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.6498559,
+    "relative_time": 0.5781967639923096,
+    "x_position": 613,
+    "y_position": 420
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.670068,
+    "relative_time": 0.5984089374542236,
+    "x_position": 603,
+    "y_position": 424
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.6908164,
+    "relative_time": 0.6191573143005371,
+    "x_position": 590,
+    "y_position": 430
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.7113366,
+    "relative_time": 0.6396775245666504,
+    "x_position": 574,
+    "y_position": 441
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.7317595,
+    "relative_time": 0.6601004600524902,
+    "x_position": 554,
+    "y_position": 454
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.752118,
+    "relative_time": 0.6804590225219727,
+    "x_position": 534,
+    "y_position": 470
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.7726755,
+    "relative_time": 0.7010164260864258,
+    "x_position": 517,
+    "y_position": 484
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.792886,
+    "relative_time": 0.7212269306182861,
+    "x_position": 502,
+    "y_position": 494
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.8135912,
+    "relative_time": 0.7419321537017822,
+    "x_position": 490,
+    "y_position": 506
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.8342533,
+    "relative_time": 0.7625942230224609,
+    "x_position": 481,
+    "y_position": 514
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.8547218,
+    "relative_time": 0.7830626964569092,
+    "x_position": 465,
+    "y_position": 526
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.875232,
+    "relative_time": 0.8035728931427002,
+    "x_position": 459,
+    "y_position": 532
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.89548,
+    "relative_time": 0.8238208293914795,
+    "x_position": 454,
+    "y_position": 538
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.916098,
+    "relative_time": 0.8444390296936035,
+    "x_position": 448,
+    "y_position": 543
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.9362779,
+    "relative_time": 0.8646187782287598,
+    "x_position": 442,
+    "y_position": 548
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.956799,
+    "relative_time": 0.8851399421691895,
+    "x_position": 439,
+    "y_position": 550
+  },
+  {
+    "trajectory_id": 1,
+    "timestamp": 1758832257.9771037,
+    "relative_time": 0.9054446220397949,
+    "x_position": 439,
+    "y_position": 550
+  }
+]
