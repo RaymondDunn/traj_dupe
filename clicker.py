@@ -115,7 +115,8 @@ def run_autoclicker(cpdf, iterations):
             delay = utils.sample_action_delay(mean=cdt, scale=scaledt, min_delay=min_delay, max_delay=max_delay)
 
             # get arc for mouse movement from current position to next
-            p0 = mouse.position
+            # p0 = np.array(mouse.position)
+            p0 = np.array(mouse.position) / 1.5
             p1 = (posx, posy)
             curvature = np.random.uniform(-0.3,0.3)
             overshoot = np.random.uniform(-0.4, 0.4)
@@ -124,11 +125,18 @@ def run_autoclicker(cpdf, iterations):
             # move mouse
             print('moving from ({},{}) to: ({},{})'.format(p0[0], p0[1], p1[0], p1[1]))
             for t in range(0, arc.shape[0]):
+                # mouse.position = (arc[t,0], arc[t,1])
                 mouse.position = (arc[t,0]*1.5, arc[t,1]*1.5)
+                
+                
+                # slightly random sleep time to simulate some trajectories taking longer/shorter
+                sleeptime = 0.0001
+                # if np.random.rand()
                 time.sleep(0.0001)
+                
 
             # predelay looks more normal to me
-            predelay = utils.sample_action_delay(mean=cdt/2, scale=scaledt, min_delay=min_delay/2, max_delay=max_delay/2)
+            predelay = utils.sample_action_delay(mean=cdt/3, scale=scaledt, min_delay=min_delay/2, max_delay=max_delay/2)
             time.sleep(predelay)
 
             # click
@@ -144,11 +152,11 @@ def run_autoclicker(cpdf, iterations):
 if __name__ == '__main__':
 
     # example recording session:
-    cpdf = example_data_extraction_from_utils(num_calibration_events=40)
+    # cpdf = example_data_extraction_from_utils(num_calibration_events=40)
     # save
-    cpdf.to_csv('data/temp_data.csv')
+    # cpdf.to_csv('data/temp_data.csv')
 
     # example playback session
-    # cpdf = pd.read_csv('data/20251104_highalc.csv')
+    cpdf = pd.read_csv('data/20251104_highalc.csv')
     # cpdf = pd.read_csv('data/temp_data.csv')
-    # run_autoclicker(cpdf=cpdf, iterations=70)
+    run_autoclicker(cpdf=cpdf, iterations=300)
